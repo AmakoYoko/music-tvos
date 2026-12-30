@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>one.lamas.musictv-renew</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/zsh</string><string>-lc</string><string>~/music/tvos/renew/renew.sh</string></array>
+  <!-- 5 h 30 et 14 h 30 (décalé de Music iOS et de Video) ; le script ne travaille que tous les RENEW_EVERY_DAYS jours. -->
+  <key>StartCalendarInterval</key>
+  <array>
+    <dict><key>Hour</key><integer>5</integer><key>Minute</key><integer>30</integer></dict>
+    <dict><key>Hour</key><integer>14</integer><key>Minute</key><integer>30</integer></dict>
+  </array>
+  <key>StandardOutPath</key><string>/tmp/musictv-renew.out</string>
+  <key>StandardErrorPath</key><string>/tmp/musictv-renew.out</string>
+</dict>
+</plist>
