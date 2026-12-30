@@ -4,7 +4,7 @@
 <dict>
   <key>Label</key><string>one.lamas.musictv-renew</string>
   <key>ProgramArguments</key>
-  <array><string>/bin/zsh</string><string>-lc</string><string>~/music/tvos/renew/renew.sh</string></array>
+  <array><string>/bin/zsh</string><string>-lc</string><string>~/music-tvos/renew/renew.sh</string></array>
   <!-- 5 h 30 et 14 h 30 (décalé de Music iOS et de Video) ; le script ne travaille que tous les RENEW_EVERY_DAYS jours. -->
   <key>StartCalendarInterval</key>
   <array>

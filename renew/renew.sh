@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Re-signe et réinstalle Music sur l'Apple TV (compte Apple gratuit : profil valable 7 jours).
 # Lancé deux fois par jour par launchd ; ne fait rien si la dernière réussite date de moins de RENEW_EVERY_DAYS.
-# Met aussi à jour l'appli : git pull du dépôt avant de compiler. À distance : ssh <mac> ~/music/tvos/renew/renew.sh --force
+# Met aussi à jour l'appli : git pull du dépôt avant de compiler. À distance : ssh <mac> ~/music-tvos/renew/renew.sh --force
 set -u
 HERE=${0:A:h}; REPO=${HERE:h}; STATE=~/Library/Application\ Support/lamas-musictv-renew
 mkdir -p "$STATE"; LOG="$STATE/last.log"; OK="$STATE/last-ok"
